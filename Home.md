@@ -1,0 +1,4 @@
+Welcome to the Loudius wiki - the playground for experiments!
+
+Here are the lists of performed experiments: 
+https://appunite.notion.site/Mega-linter-github-action-83fc41607d25412a9a53c0c7b2c2cc8a
